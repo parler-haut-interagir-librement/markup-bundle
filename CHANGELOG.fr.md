@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=881bca08706ea6771475450806c1778189df2876e1f7b908096ddb4443c793a2 -->
+<!-- phil-dev source-sha256=58f6435e460589958d72e01a38782fdcce9b83d38de437ca78ff9cd64ff75b47 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,9 +7,19 @@ Tous les changements notables de `phil/markup-bundle` sont consignés dans ce fi
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.5-alpha - 2026-12-16
 
-La prochaine version est la 0.1.4-alpha.
+### Modifié
+
+- Exige `phil/markup` 0.4 et `phil/ujo` 0.2, les versions mineures publiées le 2026-12-15, et aucune plus ancienne.
+- Les dépendances de développement prennent `phil/typography` 0.3, la version mineure publiée le 2026-12-15, et aucune
+  plus ancienne.
+
+### Sécurité
+
+- Exige `phil/markup` 0.4.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus acceptées.
+
+## 0.1.4-alpha - 2026-12-08
 
 ### Sécurité
 

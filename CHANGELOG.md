@@ -6,6 +6,18 @@ All notable changes to `phil/markup-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.5-alpha - 2026-12-16
+
+### Changed
+
+- Requires `phil/markup` 0.4 and `phil/ujo` 0.2, the minor versions published on 2026-12-15, and no earlier ones.
+- The development requirements take `phil/typography` 0.3, the minor version published on 2026-12-15, and no earlier
+  one.
+
+### Security
+
+- Requires `phil/markup` 0.4.1-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.4-alpha - 2026-12-08
 
 ### Security
