@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=22f1e42350079ad56f50812b03da92095eed06c7ce8ec452a36f5c343af0d1b6 -->
+<!-- phil-dev source-sha256=124929f98360b774dcba73a7c0be807fd02ced1f6a1fa5f47a103ce3753d1f21 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/markup-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.7-alpha - 2026-12-22
+
+### Sécurité
+
+- Refuse `twig/twig` avant la 3.32.1 quand il est installé : la version de sécurité de Twig du 2026-12-21 corrige les
+  avis sur les versions antérieures, qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé),
+  `CVE-2026-156288`, `CVE-2026-156285` et `CVE-2026-156286`.
 
 ## 0.1.6-alpha - 2026-12-18
 
